@@ -1,4 +1,5 @@
-﻿
+![Long Tail Hackathon Banner](./assets/longtail-banner.svg)
+
 ![CoinGecko API](https://img.shields.io/badge/Data%20by-CoinGecko%20API-8DC63F?style=for-the-badge)
 ![Solana](https://img.shields.io/badge/Network-Solana-9945FF?style=for-the-badge)
 ![Superteam](https://img.shields.io/badge/Hackathon-Long%20Tail-14F195?style=for-the-badge)
