@@ -1,7 +1,7 @@
 import React from 'react';
 
 export const metadata = {
-  title: 'Long Tail — CoinGecko × Solana Hackathon',
+  title: 'SafeSwap Guard — Plain-Language Pre-Swap Shield for Solana',
   description: 'Data by CoinGecko API on Solana',
 };
 

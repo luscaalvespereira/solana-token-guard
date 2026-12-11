@@ -1,4 +1,4 @@
-# Solana Token Guard (Checador Pre-Swap)
+# SafeSwap Guard — Plain-Language Pre-Swap Shield for Solana
 
 > **Data by CoinGecko API** | Hackathon Long Tail (CoinGecko API x Superteam Solana)
 

@@ -83,7 +83,7 @@ export default function Home() {
       </div>
 
       <h1 style={{ fontSize: 32, margin: '0 0 12px', background: 'linear-gradient(90deg, #14F195, #8DC63F)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>
-        Solana Token Guard (Pre-Swap)
+        SafeSwap Guard — Plain-Language Pre-Swap Shield for Solana
       </h1>
       <p style={{ color: '#D1D5DB', lineHeight: 1.6, marginBottom: 28 }}>{t.subtitle}</p>
 
